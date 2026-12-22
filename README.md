@@ -33,6 +33,6 @@ and network infrastructure.
 
 ## 🌐 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile]
+- LinkedIn:
 - https://www.linkedin.com/in/mohammad-jalekani-12a231458?trk=contact-info
-- GitHub: Mohammad Jalekani
+- GitHub: https://github.com/MohammadJalekani/MohammadJalekani
